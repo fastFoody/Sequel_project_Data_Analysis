@@ -4,7 +4,27 @@ Analyze top-paying jobs, skills, and skill demand using SQL. Results are exporte
 
 GitHub: Sequel_project_Data_Analysis
 
-SQL Files & Targets
+- Database Creation
+
+1_create_database.sql
+
+Creates the database if it does not exist.
+
+Sets initial database parameters.
+
+2_create_tables.sql
+
+Creates all required tables for the project.
+
+Defines columns, data types, primary keys, and relationships.
+
+3_modify_tables.sql
+
+Alters existing tables to fix schema issues or add new columns.
+
+Ensures tables match the requirements for the main analysis scripts.
+
+-   SQL Files & Targets
 
 1_top_paying_job.sql – Identify top-paying jobs.
 
@@ -16,7 +36,7 @@ SQL Files & Targets
 
 5_most_optimal_skill.sql – Use two CTEs to find the most optimal skill combining demand and salary, export to CSV.
 
-CSV Files
+-   CSV Files
 
 1_top_paying_job.csv – Raw job and salary data.
 
@@ -27,3 +47,5 @@ CSV Files
 4_top_skill_salary.csv – Average salary per skill.
 
 5_most_optimal_skill.csv – Most optimal skill results from combined CTE queries.
+
+
