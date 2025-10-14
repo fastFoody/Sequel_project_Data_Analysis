@@ -1,3 +1,11 @@
+/*
+Find the count of the number of remote jobs posted
+- Display top 5 skills by their demand in remote jobs
+- Include skills id, name and count of postings.
+*/
+
+
+
 WITH remote_job_skills AS (
 SELECT
     skill_id,
